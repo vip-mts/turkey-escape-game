@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1a08;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  h1 {
+    color: #ffd94d;
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+  p.tagline {
+    color: #ffe9b8;
+    margin: 0;
+    font-size: 15px;
+  }
+  #wrap {
+    width: min(960px, 96vw);
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ff8c42;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  p.controls {
+    color: #cbb28a;
+    margin: 0;
+    font-size: 13px;
+    text-align: center;
+  }
+  p.controls b { color: #ffe9b8; }
+</style>
+</head>
+<body>
+  <h1>🦃 GOBBLE DASH</h1>
+  <p class="tagline">Thanksgiving Escape — outrun the farmer, dodge the kitchen, reach the forest.</p>
+  <div id="wrap"><canvas id="game"></canvas></div>
+  <p class="controls"><b>SPACE / click</b> jump &times;2 &nbsp;·&nbsp; <b>↓</b> slide &nbsp;·&nbsp; <b>SHIFT</b> dash &nbsp;·&nbsp; <b>H</b> hide in hay &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
